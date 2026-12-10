@@ -15,7 +15,7 @@ const directChargeSchema = z.object({
       'Phone number must be 10 digits and start with 09 or 07'
     ),
   currency: z.string(),
-  amount: z.string(),
+  amount: z.coerce.number().positive(),
   tx_ref: z.string(),
   type: z.string(),
 });
